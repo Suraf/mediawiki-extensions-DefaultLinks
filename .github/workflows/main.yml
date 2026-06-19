@@ -23,16 +23,16 @@ jobs:
           # as this will disable xdebug which slows all processes significantly
           coverage: none
           extensions: ast
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
 
       - name: Checkout Mediawiki
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           repository: wikimedia/mediawiki
           ref: ${{ matrix.mw }}
 
       - name: Checkout DefaultLinks extension
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           path: extensions/DefaultLinks
 
